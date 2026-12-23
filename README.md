@@ -2,7 +2,7 @@
 
 `gk` is GitKraken on the command line. The core functionality is focused on "Work Items" which can be thought of as the feature or issue you are trying to tackle. This allows you to work with multiple repos at once and get the same UX as if you were in a monorepo. We also provide robust AI-powered commit messages and Pull Request generation. It also provides an MCP server that streamlines working with git and your Issue and git hosting providers.
 
-GitKraken CLI is available on macOS, Windows, and Unix systems.
+GitKraken CLI is available on macOS, Windows, and UNIX systems.
 
 ![](./images/cli-header-wide.png)
 
@@ -119,19 +119,17 @@ brew install gitkraken-cli
 Or download it from the [releases page](https://github.com/gitkraken/gk-cli/releases) and add it to your binaries folder:
 
 ```bash
-mv ~/Downloads/gk /usr/local/bin/gk
+sudo mv ~/Downloads/gk /usr/local/bin/gk
 ```
 
 ---
 
-### Unix / Ubuntu
-
-[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/gitkraken-cli)
+### UNIX
 
 `gk` is available as a downloadable binary from the [releases page](https://github.com/gitkraken/gk-cli/releases). Once you have it, add it to your binaries folder:
 
 ```bash
-mv ~/Downloads/gk /usr/local/bin/gk
+sudo mv ~/Downloads/gk /usr/local/bin/gk
 ```
 
 Or create a new directory, move the binary and add it to $PATH:
@@ -139,8 +137,12 @@ Or create a new directory, move the binary and add it to $PATH:
 ```bash
 mkdir "$HOME/cli"
 mv ~/Downloads/gk "$HOME/cli"
-export PATH="$HOME/gk:$PATH"
+export PATH="$HOME/cli:$PATH"
 ```
+
+---
+
+### Linux packages
 
 You can also [download][releases page] your corresponding package (`.deb`, `.rpm`) and install it with:
 
